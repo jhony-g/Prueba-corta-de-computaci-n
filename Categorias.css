@@ -1,0 +1,20 @@
+.categorías {
+  max-width: 1300px;   
+  margin: auto;      
+  padding: 15px; 
+}     
+
+.categorías p {
+  text-align: justify; 
+  font-size: 30px;
+}
+
+.categorías h2 {
+  text-align: left; 
+  margin-bottom: 20px; 
+  font-size: 30px;
+  }
+
+.ul, li{
+    font-size: 30px;
+}
